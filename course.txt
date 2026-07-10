@@ -1,0 +1,4 @@
+Course Name:Introduction to Information Systems
+Course Code:IS1203
+Semester:2
+Credits:3
